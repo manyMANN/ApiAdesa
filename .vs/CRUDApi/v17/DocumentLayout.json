@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ebarriguete\\Desktop\\Net\\CRUDApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D35377B8-1E7B-40CD-8168-773EC12985F8}|CRUDApi\\CRUDApi.csproj|c:\\users\\ebarriguete\\desktop\\net\\crudapi\\crudapi\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{D35377B8-1E7B-40CD-8168-773EC12985F8}|CRUDApi\\CRUDApi.csproj|solutionrelative:crudapi\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D35377B8-1E7B-40CD-8168-773EC12985F8}|CRUDApi\\CRUDApi.csproj|c:\\users\\ebarriguete\\desktop\\net\\crudapi\\crudapi\\models\\estatuspedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D35377B8-1E7B-40CD-8168-773EC12985F8}|CRUDApi\\CRUDApi.csproj|solutionrelative:crudapi\\models\\estatuspedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D35377B8-1E7B-40CD-8168-773EC12985F8}|CRUDApi\\CRUDApi.csproj|c:\\users\\ebarriguete\\desktop\\net\\crudapi\\crudapi\\models\\logistica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D35377B8-1E7B-40CD-8168-773EC12985F8}|CRUDApi\\CRUDApi.csproj|solutionrelative:crudapi\\models\\logistica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D35377B8-1E7B-40CD-8168-773EC12985F8}|CRUDApi\\CRUDApi.csproj|c:\\users\\ebarriguete\\desktop\\net\\crudapi\\crudapi\\models\\corrida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D35377B8-1E7B-40CD-8168-773EC12985F8}|CRUDApi\\CRUDApi.csproj|solutionrelative:crudapi\\models\\corrida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D35377B8-1E7B-40CD-8168-773EC12985F8}|CRUDApi\\CRUDApi.csproj|c:\\users\\ebarriguete\\desktop\\net\\crudapi\\crudapi\\models\\orden.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D35377B8-1E7B-40CD-8168-773EC12985F8}|CRUDApi\\CRUDApi.csproj|solutionrelative:crudapi\\models\\orden.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D35377B8-1E7B-40CD-8168-773EC12985F8}|CRUDApi\\CRUDApi.csproj|c:\\users\\ebarriguete\\desktop\\net\\crudapi\\crudapi\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D35377B8-1E7B-40CD-8168-773EC12985F8}|CRUDApi\\CRUDApi.csproj|solutionrelative:crudapi\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D35377B8-1E7B-40CD-8168-773EC12985F8}|CRUDApi\\CRUDApi.csproj|c:\\users\\ebarriguete\\desktop\\net\\crudapi\\crudapi\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D35377B8-1E7B-40CD-8168-773EC12985F8}|CRUDApi\\CRUDApi.csproj|solutionrelative:crudapi\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D35377B8-1E7B-40CD-8168-773EC12985F8}|CRUDApi\\CRUDApi.csproj|c:\\users\\ebarriguete\\desktop\\net\\crudapi\\crudapi\\models\\modelo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D35377B8-1E7B-40CD-8168-773EC12985F8}|CRUDApi\\CRUDApi.csproj|solutionrelative:crudapi\\models\\modelo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\ebarriguete\\Desktop\\Net\\CRUDApi\\CRUDApi\\.gitignore",
+              "RelativeDocumentMoniker": "CRUDApi\\.gitignore",
+              "ToolTip": "C:\\Users\\ebarriguete\\Desktop\\Net\\CRUDApi\\CRUDApi\\.gitignore",
+              "RelativeToolTip": "CRUDApi\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-19T22:48:23.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Logistica.cs",
+              "DocumentMoniker": "C:\\Users\\ebarriguete\\Desktop\\Net\\CRUDApi\\CRUDApi\\Models\\Logistica.cs",
+              "RelativeDocumentMoniker": "CRUDApi\\Models\\Logistica.cs",
+              "ToolTip": "C:\\Users\\ebarriguete\\Desktop\\Net\\CRUDApi\\CRUDApi\\Models\\Logistica.cs",
+              "RelativeToolTip": "CRUDApi\\Models\\Logistica.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T22:05:29.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EstatusPedido.cs",
+              "DocumentMoniker": "C:\\Users\\ebarriguete\\Desktop\\Net\\CRUDApi\\CRUDApi\\Models\\EstatusPedido.cs",
+              "RelativeDocumentMoniker": "CRUDApi\\Models\\EstatusPedido.cs",
+              "ToolTip": "C:\\Users\\ebarriguete\\Desktop\\Net\\CRUDApi\\CRUDApi\\Models\\EstatusPedido.cs",
+              "RelativeToolTip": "CRUDApi\\Models\\EstatusPedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T22:02:37.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Corrida.cs",
+              "DocumentMoniker": "C:\\Users\\ebarriguete\\Desktop\\Net\\CRUDApi\\CRUDApi\\Models\\Corrida.cs",
+              "RelativeDocumentMoniker": "CRUDApi\\Models\\Corrida.cs",
+              "ToolTip": "C:\\Users\\ebarriguete\\Desktop\\Net\\CRUDApi\\CRUDApi\\Models\\Corrida.cs",
+              "RelativeToolTip": "CRUDApi\\Models\\Corrida.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T20:18:22.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Modelo.cs",
+              "DocumentMoniker": "C:\\Users\\ebarriguete\\Desktop\\Net\\CRUDApi\\CRUDApi\\Models\\Modelo.cs",
+              "RelativeDocumentMoniker": "CRUDApi\\Models\\Modelo.cs",
+              "ToolTip": "C:\\Users\\ebarriguete\\Desktop\\Net\\CRUDApi\\CRUDApi\\Models\\Modelo.cs",
+              "RelativeToolTip": "CRUDApi\\Models\\Modelo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T20:18:21.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Orden.cs",
+              "DocumentMoniker": "C:\\Users\\ebarriguete\\Desktop\\Net\\CRUDApi\\CRUDApi\\Models\\Orden.cs",
+              "RelativeDocumentMoniker": "CRUDApi\\Models\\Orden.cs",
+              "ToolTip": "C:\\Users\\ebarriguete\\Desktop\\Net\\CRUDApi\\CRUDApi\\Models\\Orden.cs",
+              "RelativeToolTip": "CRUDApi\\Models\\Orden.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T20:09:36.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\ebarriguete\\Desktop\\Net\\CRUDApi\\CRUDApi\\Models\\Pedido.cs",
+              "RelativeDocumentMoniker": "CRUDApi\\Models\\Pedido.cs",
+              "ToolTip": "C:\\Users\\ebarriguete\\Desktop\\Net\\CRUDApi\\CRUDApi\\Models\\Pedido.cs",
+              "RelativeToolTip": "CRUDApi\\Models\\Pedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T20:08:21.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\ebarriguete\\Desktop\\Net\\CRUDApi\\CRUDApi\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "CRUDApi\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\ebarriguete\\Desktop\\Net\\CRUDApi\\CRUDApi\\Models\\Cliente.cs",
+              "RelativeToolTip": "CRUDApi\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T19:51:39.566Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
